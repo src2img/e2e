@@ -1,3 +1,3 @@
-# e2e
+# Pre-compiled Java Sample Application
 
-This repository contains branches with sample code for our e2e tests.
+This is taken from upstream before https://github.com/paketo-buildpacks/samples/pull/1769 removed it.
